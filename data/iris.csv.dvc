@@ -1,6 +1,6 @@
 outs:
-- md5: 8215afc33f59c42a868782d853fa8200
-  size: 4607
+- md5: 9ba8ca93aa1ef5e278e7e26b3f5808a4
+  size: 899
   isexec: true
   hash: md5
   path: iris.csv
