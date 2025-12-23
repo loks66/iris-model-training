@@ -1,5 +1,5 @@
 outs:
-- md5: 40f21a2e7ffa11aa7d37ca55a126e18b
-  size: 3457
+- md5: 43741144de83ffbc3266ec158a82067d
+  size: 2225
   hash: md5
   path: iris_model.pkl
